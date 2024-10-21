@@ -1,5 +1,7 @@
 **AAA - Understanding AAA Authorization exec Command in Cisco IOS**
 
+●○●○●○●○●●○●○●○●○●●○●○●○●○●●○●○●○●○●●○●○●○●○●●○●○●○●○●●○●○●○●○●●○●○●○●○●
+
 The `aaa authorization exec default` command in Cisco IOS is used to define the authorization method for user EXEC sessions for AAA. The available options for this command include:
 
 * `cache`: Uses cached-group.
